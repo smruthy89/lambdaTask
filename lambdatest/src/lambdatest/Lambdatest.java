@@ -13,7 +13,7 @@ WebDriver driver= new FirefoxDriver();
 driver.get("https://ecommerce-playground.lambdatest.io/index.php?route=account/login");
 driver.findElement(By.name("email")).sendKeys("gigi@90.gmail.com");
 driver.findElement(By.name("password")).sendKeys("1234");
-
+driver.findElement(By.xpath("//*[@id=\"content\"]/div/div[2]/div/div/form/input")).click();
 
 
 	}
